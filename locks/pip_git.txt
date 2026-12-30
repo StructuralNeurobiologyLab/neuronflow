@@ -1,0 +1,3 @@
+# The two packages without a release on PyPI; install after pip.txt with the same options
+funlib.evaluate @ git+https://github.com/funkelab/funlib.evaluate.git@d2852b355910ee8081d0f6edc787c80cb94db909
+mednextv1 @ git+https://github.com/MIC-DKFZ/MedNeXt.git@0b78ed869fbd1cc2fd38754d2f8519f1b72d43ba

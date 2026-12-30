@@ -1,0 +1,12 @@
+# Python 3.12. Newer versions of kimimaro give longer skeletons than those of the released cubes.
+numpy==1.26.4
+zarr==3.1.5
+scipy
+scikit-image==0.22.0
+connected-components-3d==3.12.4
+networkx==3.2.1
+tqdm
+kimimaro==3.6.0
+igneous-pipeline==4.24.0
+cloud-volume==8.32.1
+zfpy==1.0.1

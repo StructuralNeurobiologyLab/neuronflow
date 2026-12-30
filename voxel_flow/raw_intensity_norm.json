@@ -1,0 +1,11 @@
+{
+ "__doc__": "Contrast windows [lo, hi] of the raw images (0-1) per dataset, mapped onto the window of H01 (__ref__); other datasets are used as stored. MICrONS: chosen so that the tissue has the mean and spread of H01.",
+ "__ref__": [
+  0.019607843831181526,
+  0.9725490212440491
+ ],
+ "microns": [
+  0.443,
+  0.607
+ ]
+}

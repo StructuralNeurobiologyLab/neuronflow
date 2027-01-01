@@ -28,6 +28,7 @@ The original j0126 skeletons are from Januszewski et al. (2018).
   title   = {NeuronFlow: Volumetric image generation and segmentation for connectomics},
   author  = {Rieger, Franz and Urbanov{\'a}, Zuzana and L{\u{a}}c{\u{a}}tu{\c{s}}u, Ana-Maria and Mancu, Andrei and Kornfeld, Joergen M. R.},
   journal = {bioRxiv},
-  year    = {2026}
+  year    = {2026},
+  doi     = {10.64898/2026.12.30.777319}
 }
 ```
